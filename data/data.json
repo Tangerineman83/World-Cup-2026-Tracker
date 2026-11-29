@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T03:58:10Z",
-  "updatedDisplay": "29 Nov 2026, 03:58z",
+  "updated": "2026-11-29T17:01:51Z",
+  "updatedDisplay": "29 Nov 2026, 17:01z",
   "metric": "50% stadium Wikipedia + 50% Wikivoyage vs same-period baseline (2019/2022/2023) | GDP impact: modelled visitor spend estimate | Matches: static kickoff-time schedule",
   "baselineYears": [
     2019,
@@ -133,8 +133,8 @@
       "baselineStadiumAvgWeekly": 4491.7,
       "baselineVoyageAvgWeekly": 782.7,
       "wikivoyageLowConf": false,
-      "lastWeekCombined": 795.8,
-      "lastWeekStadium": 609.2,
+      "lastWeekCombined": 803.5,
+      "lastWeekStadium": 624.7,
       "lastWeekVoyage": 982.4,
       "lastWeekPts": 10,
       "matchesTotal": 5,
