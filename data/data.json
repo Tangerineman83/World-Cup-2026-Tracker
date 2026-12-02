@@ -57,6 +57,13 @@
       "stadium_total": 20259,
       "wikivoyage_total": 1161,
       "wikivoyage_low_conf": false
+    },
+    "Seattle": {
+      "stadium_avg_weekly": 6354.7,
+      "wikivoyage_avg_weekly": 347.7,
+      "stadium_total": 19064,
+      "wikivoyage_total": 1043,
+      "wikivoyage_low_conf": false
     }
   },
   "cities": [
