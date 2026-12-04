@@ -29,6 +29,13 @@
       "stadium_total": 66097,
       "wikivoyage_total": 358,
       "wikivoyage_low_conf": true
+    },
+    "Mexico City": {
+      "stadium_avg_weekly": 11261.3,
+      "wikivoyage_avg_weekly": 702.3,
+      "stadium_total": 33784,
+      "wikivoyage_total": 2107,
+      "wikivoyage_low_conf": false
     }
   },
   "cities": [
