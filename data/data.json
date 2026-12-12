@@ -99,6 +99,13 @@
       "stadium_total": 28528,
       "wikivoyage_total": 809,
       "wikivoyage_low_conf": false
+    },
+    "Vancouver": {
+      "stadium_avg_weekly": 3901.3,
+      "wikivoyage_avg_weekly": 205.3,
+      "stadium_total": 11704,
+      "wikivoyage_total": 616,
+      "wikivoyage_low_conf": false
     }
   },
   "cities": [
