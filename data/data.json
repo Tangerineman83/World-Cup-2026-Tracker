@@ -106,6 +106,13 @@
       "stadium_total": 11704,
       "wikivoyage_total": 616,
       "wikivoyage_low_conf": false
+    },
+    "Monterrey": {
+      "stadium_avg_weekly": 2158.7,
+      "wikivoyage_avg_weekly": 180.3,
+      "stadium_total": 6476,
+      "wikivoyage_total": 541,
+      "wikivoyage_low_conf": false
     }
   },
   "cities": [
