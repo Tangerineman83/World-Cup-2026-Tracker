@@ -7,118 +7,13 @@
     2022,
     2023
   ],
-  "baselineWindow": "2026-12-05 to 2026-12-11 (equiv. in [2019, 2022, 2023])",
+  "baselineWindow": "2026-12-06 to 2026-12-12 (equiv. in [2019, 2022, 2023])",
   "baselines": {
     "New York / New Jersey": {
-      "stadium_avg_weekly": 15415.7,
-      "wikivoyage_avg_weekly": 1002.7,
-      "stadium_total": 46247,
-      "wikivoyage_total": 3008,
-      "wikivoyage_low_conf": false
-    },
-    "Los Angeles": {
-      "stadium_avg_weekly": 27189.0,
-      "wikivoyage_avg_weekly": 1215.0,
-      "stadium_total": 81567,
-      "wikivoyage_total": 3645,
-      "wikivoyage_low_conf": false
-    },
-    "Dallas": {
-      "stadium_avg_weekly": 19866.0,
-      "wikivoyage_avg_weekly": 182.0,
-      "stadium_total": 59598,
-      "wikivoyage_total": 546,
-      "wikivoyage_low_conf": false
-    },
-    "Mexico City": {
-      "stadium_avg_weekly": 3178.3,
-      "wikivoyage_avg_weekly": 636.0,
-      "stadium_total": 9535,
-      "wikivoyage_total": 1908,
-      "wikivoyage_low_conf": false
-    },
-    "Miami": {
-      "stadium_avg_weekly": 12833.3,
-      "wikivoyage_avg_weekly": 341.3,
-      "stadium_total": 38500,
-      "wikivoyage_total": 1024,
-      "wikivoyage_low_conf": false
-    },
-    "Atlanta": {
-      "stadium_avg_weekly": 15667.7,
-      "wikivoyage_avg_weekly": 657.0,
-      "stadium_total": 47003,
-      "wikivoyage_total": 1971,
-      "wikivoyage_low_conf": false
-    },
-    "San Francisco": {
-      "stadium_avg_weekly": 10614.7,
-      "wikivoyage_avg_weekly": 454.7,
-      "stadium_total": 31844,
-      "wikivoyage_total": 1364,
-      "wikivoyage_low_conf": false
-    },
-    "Seattle": {
-      "stadium_avg_weekly": 4432.0,
-      "wikivoyage_avg_weekly": 466.0,
-      "stadium_total": 13296,
-      "wikivoyage_total": 1398,
-      "wikivoyage_low_conf": false
-    },
-    "Toronto": {
-      "stadium_avg_weekly": 3055.7,
-      "wikivoyage_avg_weekly": 289.0,
-      "stadium_total": 9167,
-      "wikivoyage_total": 867,
-      "wikivoyage_low_conf": false
-    },
-    "Boston": {
-      "stadium_avg_weekly": 12142.0,
-      "wikivoyage_avg_weekly": 636.0,
-      "stadium_total": 36426,
-      "wikivoyage_total": 1908,
-      "wikivoyage_low_conf": false
-    },
-    "Guadalajara": {
-      "stadium_avg_weekly": 1476.3,
-      "wikivoyage_avg_weekly": 212.0,
-      "stadium_total": 4429,
-      "wikivoyage_total": 636,
-      "wikivoyage_low_conf": false
-    },
-    "Houston": {
-      "stadium_avg_weekly": 6979.0,
-      "wikivoyage_avg_weekly": 206.3,
-      "stadium_total": 20937,
-      "wikivoyage_total": 619,
-      "wikivoyage_low_conf": false
-    },
-    "Philadelphia": {
-      "stadium_avg_weekly": 6984.7,
-      "wikivoyage_avg_weekly": 256.3,
-      "stadium_total": 20954,
-      "wikivoyage_total": 769,
-      "wikivoyage_low_conf": false
-    },
-    "Vancouver": {
-      "stadium_avg_weekly": 4139.0,
-      "wikivoyage_avg_weekly": 309.3,
-      "stadium_total": 12417,
-      "wikivoyage_total": 928,
-      "wikivoyage_low_conf": false
-    },
-    "Monterrey": {
-      "stadium_avg_weekly": 2346.7,
-      "wikivoyage_avg_weekly": 191.7,
-      "stadium_total": 7040,
-      "wikivoyage_total": 575,
-      "wikivoyage_low_conf": false
-    },
-    "Kansas City": {
-      "stadium_avg_weekly": 7176.3,
-      "wikivoyage_avg_weekly": 161.7,
-      "stadium_total": 21529,
-      "wikivoyage_total": 485,
+      "stadium_avg_weekly": 16943.0,
+      "wikivoyage_avg_weekly": 986.7,
+      "stadium_total": 50829,
+      "wikivoyage_total": 2960,
       "wikivoyage_low_conf": false
     }
   },
@@ -539,5 +434,6 @@
       "hotelRateUsd": 220,
       "hotelPremiumPct": 2
     }
-  ]
+  ],
+  "_baselineInProgress": true
 }
