@@ -64,6 +64,13 @@
       "stadium_total": 14361,
       "wikivoyage_total": 1325,
       "wikivoyage_low_conf": false
+    },
+    "Toronto": {
+      "stadium_avg_weekly": 3147.0,
+      "wikivoyage_avg_weekly": 394.3,
+      "stadium_total": 9441,
+      "wikivoyage_total": 1183,
+      "wikivoyage_low_conf": false
     }
   },
   "cities": [
