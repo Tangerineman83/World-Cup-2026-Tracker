@@ -92,6 +92,13 @@
       "stadium_total": 15315,
       "wikivoyage_total": 600,
       "wikivoyage_low_conf": false
+    },
+    "Philadelphia": {
+      "stadium_avg_weekly": 12332.7,
+      "wikivoyage_avg_weekly": 501.7,
+      "stadium_total": 36998,
+      "wikivoyage_total": 1505,
+      "wikivoyage_low_conf": false
     }
   },
   "cities": [
