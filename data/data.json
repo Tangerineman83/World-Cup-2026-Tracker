@@ -113,6 +113,13 @@
       "stadium_total": 7816,
       "wikivoyage_total": 506,
       "wikivoyage_low_conf": false
+    },
+    "Kansas City": {
+      "stadium_avg_weekly": 3262.3,
+      "wikivoyage_avg_weekly": 149.3,
+      "stadium_total": 9787,
+      "wikivoyage_total": 448,
+      "wikivoyage_low_conf": true
     }
   },
   "cities": [
