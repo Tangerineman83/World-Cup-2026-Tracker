@@ -71,6 +71,13 @@
       "stadium_total": 10785,
       "wikivoyage_total": 854,
       "wikivoyage_low_conf": false
+    },
+    "Boston": {
+      "stadium_avg_weekly": 8187.0,
+      "wikivoyage_avg_weekly": 598.7,
+      "stadium_total": 24561,
+      "wikivoyage_total": 1796,
+      "wikivoyage_low_conf": false
     }
   },
   "cities": [
