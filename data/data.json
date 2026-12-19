@@ -36,6 +36,13 @@
       "stadium_total": 12128,
       "wikivoyage_total": 1858,
       "wikivoyage_low_conf": false
+    },
+    "Miami": {
+      "stadium_avg_weekly": 11091.0,
+      "wikivoyage_avg_weekly": 516.0,
+      "stadium_total": 33273,
+      "wikivoyage_total": 1548,
+      "wikivoyage_low_conf": false
     }
   },
   "cities": [
