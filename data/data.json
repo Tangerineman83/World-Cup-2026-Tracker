@@ -22,6 +22,13 @@
       "stadium_total": 78726,
       "wikivoyage_total": 2418,
       "wikivoyage_low_conf": false
+    },
+    "Dallas": {
+      "stadium_avg_weekly": 13122.3,
+      "wikivoyage_avg_weekly": 186.7,
+      "stadium_total": 39367,
+      "wikivoyage_total": 560,
+      "wikivoyage_low_conf": false
     }
   },
   "cities": [
