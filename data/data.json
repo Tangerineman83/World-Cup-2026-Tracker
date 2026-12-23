@@ -15,6 +15,13 @@
       "stadium_total": 49593,
       "wikivoyage_total": 2266,
       "wikivoyage_low_conf": false
+    },
+    "Los Angeles": {
+      "stadium_avg_weekly": 26805.0,
+      "wikivoyage_avg_weekly": 517.0,
+      "stadium_total": 80415,
+      "wikivoyage_total": 1551,
+      "wikivoyage_low_conf": false
     }
   },
   "cities": [
