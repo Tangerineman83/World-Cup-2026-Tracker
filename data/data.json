@@ -78,6 +78,13 @@
       "stadium_total": 25902,
       "wikivoyage_total": 1777,
       "wikivoyage_low_conf": false
+    },
+    "Guadalajara": {
+      "stadium_avg_weekly": 2041.0,
+      "wikivoyage_avg_weekly": 175.0,
+      "stadium_total": 6123,
+      "wikivoyage_total": 525,
+      "wikivoyage_low_conf": false
     }
   },
   "cities": [
