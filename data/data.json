@@ -43,6 +43,13 @@
       "stadium_total": 51453,
       "wikivoyage_total": 993,
       "wikivoyage_low_conf": false
+    },
+    "Atlanta": {
+      "stadium_avg_weekly": 9579.3,
+      "wikivoyage_avg_weekly": 697.3,
+      "stadium_total": 28738,
+      "wikivoyage_total": 2092,
+      "wikivoyage_low_conf": false
     }
   },
   "cities": [
