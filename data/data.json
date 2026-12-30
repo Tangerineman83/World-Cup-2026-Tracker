@@ -85,6 +85,13 @@
       "stadium_total": 4334,
       "wikivoyage_total": 459,
       "wikivoyage_low_conf": false
+    },
+    "Houston": {
+      "stadium_avg_weekly": 9865.7,
+      "wikivoyage_avg_weekly": 172.0,
+      "stadium_total": 29597,
+      "wikivoyage_total": 516,
+      "wikivoyage_low_conf": false
     }
   },
   "cities": [
