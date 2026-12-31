@@ -50,6 +50,13 @@
       "stadium_total": 60089,
       "wikivoyage_total": 429,
       "wikivoyage_low_conf": true
+    },
+    "San Francisco": {
+      "stadium_avg_weekly": 10114.0,
+      "wikivoyage_avg_weekly": 362.0,
+      "stadium_total": 30342,
+      "wikivoyage_total": 1086,
+      "wikivoyage_low_conf": false
     }
   },
   "cities": [
