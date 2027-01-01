@@ -36,6 +36,13 @@
       "stadium_total": 0,
       "wikivoyage_total": 0,
       "wikivoyage_low_conf": true
+    },
+    "Miami": {
+      "stadium_avg_weekly": 0.0,
+      "wikivoyage_avg_weekly": 0.0,
+      "stadium_total": 0,
+      "wikivoyage_total": 0,
+      "wikivoyage_low_conf": true
     }
   },
   "cities": [
