@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T16:46:03Z",
-  "updatedDisplay": "01 Jan 2027, 16:46z",
+  "updated": "2027-01-02T03:42:54Z",
+  "updatedDisplay": "02 Jan 2027, 03:42z",
   "metric": "50% stadium Wikipedia + 50% Wikivoyage vs same-period baseline (2019/2022/2023) | GDP impact: modelled visitor spend estimate | Matches: static kickoff-time schedule",
   "baselineYears": [
     2019,
@@ -539,6 +539,5 @@
       "hotelRateUsd": 344,
       "hotelPremiumPct": 30
     }
-  ],
-  "_baselineInProgress": true
+  ]
 }
